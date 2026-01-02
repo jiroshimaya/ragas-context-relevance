@@ -1,0 +1,12 @@
+[project]
+name = "ragas-context-relevance"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "datasets>=4.4.2",
+    "langchain-openai>=1.1.6",
+    "openai>=1.0.0",
+    "ragas>=0.4.2",
+]
